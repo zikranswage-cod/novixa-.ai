@@ -1,0 +1,6 @@
+{
+  "name": "Novixa AI",
+  "description": "Premium multi-agent full-stack AI workspace platform featuring AI Mission Mode, Smart Workspaces, Prompt Studio, and multi-agent collaborations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
